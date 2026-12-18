@@ -1,0 +1,7 @@
+groq
+deepgram-sdk
+python-dotenv
+pydub
+imageio-ffmpeg
+SpeechRecognition
+pillow
